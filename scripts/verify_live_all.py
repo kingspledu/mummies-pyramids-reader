@@ -47,10 +47,12 @@ def main():
         scenes = json.load(f)['scenes']
     scene_urls = [f"{BASE}/assets/scenes/{sc['scene_id']}.jpg" for sc in scenes]
 
-    # 3. All 46 consistency sheets
-    cons_dir = os.path.join(PROJ, 'assets', 'consistency')
-    cons_files = sorted(f for f in os.listdir(cons_dir) if f.endswith('.jpg'))
-    cons_urls = [f"{BASE}/assets/consistency/{fn}" for fn in cons_files]
+    # 3. All 46 consistency sheets (characters 24 + lineups 2 + backgrounds 20)
+    cons_urls = []
+    for sub in ('characters', 'lineups', 'backgrounds'):
+        d = os.path.join(PROJ, 'assets', sub)
+        for fn in sorted(f for f in os.listdir(d) if f.endswith('.jpg')):
+            cons_urls.append(f"{BASE}/assets/{sub}/{fn}")
 
     all_imgs = scene_urls + cons_urls
     ok, bad = 0, []
