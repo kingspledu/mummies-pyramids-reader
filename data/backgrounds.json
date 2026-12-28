@@ -1,0 +1,167 @@
+{
+  "book_title": "Magic Tree House Fact Tracker: Mummies and Pyramids",
+  "style_lock": "Photorealistic 35mm Kodak film still, authentic ancient Egyptian architecture, sunlit desert stone and torchlit tombs, no text, no watermarks, no modern clutter in ancient scenes",
+  "total_backgrounds": 20,
+  "backgrounds": [
+    {
+      "id": "bg_nile_river_valley",
+      "name": "Nile River Valley & Fertile Floodplain",
+      "era": "Ancient Egypt",
+      "pages": [14, 15, 16, 17, 26, 27],
+      "description": "Lush emerald strip of papyrus reeds, date palms, and irrigated wheat fields hugging the broad glistening Nile River, abruptly bordered by golden Sahara desert cliffs.",
+      "prompt_token": "Broad shimmering Nile River in ancient Egypt flanked by lush green papyrus marshes, date palm groves, irrigated terraced wheat fields, and golden Sahara desert cliffs rising sharply beyond the green belt"
+    },
+    {
+      "id": "bg_mudbrick_village",
+      "name": "Ancient Egyptian Mudbrick Farming Village",
+      "era": "Ancient Egypt",
+      "pages": [26, 27, 28, 29, 30, 31],
+      "description": "Sun-baked tan mudbrick flat-roofed houses along narrow dusty lanes, rooftop reed awnings, clay ovens baking flat bread, and woven grain baskets.",
+      "prompt_token": "Authentic ancient Egyptian village of sun-dried tan mudbrick houses with flat roofs, wooden ladders, woven reed shade awnings, outdoor clay bread ovens, and pottery water jars along a sunlit dirt lane"
+    },
+    {
+      "id": "bg_noble_villa_garden",
+      "name": "Wealthy Egyptian Courtyard Villa & Lotus Pool",
+      "era": "New Kingdom Egypt",
+      "pages": [30, 31, 32, 33],
+      "description": "Walled whitewashed mudbrick estate with painted papyrus-columned portico, rectangular lotus pond stocked with fish, fig trees, and cool breezy reception hall.",
+      "prompt_token": "Tranquil ancient Egyptian noble's walled courtyard villa with whitewashed walls, painted lotus-capital wooden columns, a rectangular turquoise reflection pool blooming with blue water lilies, shaded by fig and palm trees"
+    },
+    {
+      "id": "bg_scribe_school_papyrus",
+      "name": "Egyptian Scribe School & Papyrus Workshop",
+      "era": "Ancient Egypt",
+      "pages": [22, 23, 24, 34, 35],
+      "description": "Sunlit sandstone temple courtyard colonnade with rolled papyrus scrolls, stone ostraca writing tablets, wooden ink palettes, and carved hieroglyphic pillars.",
+      "prompt_token": "Sunlit ancient Egyptian temple courtyard scribe school beneath carved sandstone colonnades, woven reed floor mats, rolled golden papyrus scrolls, limestone writing flakes, and wooden ink palettes"
+    },
+    {
+      "id": "bg_egyptian_temple_karnak",
+      "name": "Grand Egyptian Temple of the Sun God Ra",
+      "era": "New Kingdom Egypt",
+      "pages": [38, 39, 40, 41, 42, 43, 44],
+      "description": "Monumental sandstone temple pylons, avenue of carved stone sphinxes, towering hypostyle hall of painted lotus columns, and golden sunbeams piercing incense smoke.",
+      "prompt_token": "Monumental ancient Egyptian sandstone temple with towering battered pylon gates, carved hieroglyphic hypostyle hall of colossal painted papyrus columns, bronze incense braziers, and dramatic golden sunbeams"
+    },
+    {
+      "id": "bg_embalming_tent_wabet",
+      "name": "Sacred Embalming Tent (Wabet)",
+      "era": "New Kingdom Egypt",
+      "pages": [48, 49, 50, 51, 52, 53, 54, 55, 56],
+      "description": "Clean linen-draped open-air embalming pavilion near the Nile with a sloped limestone table, four carved alabaster canopic jars, mounds of white natron salt, resin bowls, and neatly folded linen bandages.",
+      "prompt_token": "Reverent sunlit ancient Egyptian embalming pavilion draped in cream linen curtains, featuring a clean sloped limestone table, four carved alabaster canopic jars, pottery bowls of white natron salt, sacred oils, and neatly stacked rolls of white linen"
+    },
+    {
+      "id": "bg_funeral_barge_nile",
+      "name": "Royal Funeral Barge Crossing the Nile",
+      "era": "New Kingdom Egypt",
+      "pages": [58, 59, 60, 61, 62, 63],
+      "description": "Gilded cedar funerary barge with lotus-curved prow carrying a draped wooden shrine across the golden dusk waters of the Nile toward the western desert cliffs.",
+      "prompt_token": "Solemn ancient Egyptian cedar funerary barge with curved lotus prow carrying a draped gilded wooden shrine across calm amber sunset waters of the Nile toward the western desert hills"
+    },
+    {
+      "id": "bg_step_pyramid_saqqara",
+      "name": "Step Pyramid of King Zoser at Saqqara",
+      "era": "Old Kingdom (c. 2670 B.C.)",
+      "pages": [66, 67, 68, 69],
+      "description": "Six-tiered limestone Step Pyramid rising above a walled stone mortuary complex and vast rippled desert sands at Saqqara.",
+      "prompt_token": "Historic six-tiered limestone Step Pyramid of King Zoser at Saqqara rising above a recessed white limestone enclosure wall and sunlit golden Egyptian desert sands"
+    },
+    {
+      "id": "bg_giza_construction_ramps",
+      "name": "Great Pyramid Construction Site (Ramps & Sledges)",
+      "era": "Old Kingdom (c. 2560 B.C.)",
+      "pages": [70, 71, 72, 74, 75, 76, 77],
+      "description": "Colossal half-built stepped limestone pyramid wrapped in wide mudbrick-and-rubble hauling ramps, wooden sledges carrying dressed stone blocks, hemp ropes, and organized workers' camp.",
+      "prompt_token": "Epic Old Kingdom construction site of the Great Pyramid of Giza half-completed, with wide sloped mudbrick hauling ramps, massive dressed limestone blocks on wooden sledges, hemp hauling ropes, and desert dust in bright sunlight"
+    },
+    {
+      "id": "bg_giza_plateau_sphinx",
+      "name": "Completed Great Pyramids & Great Sphinx of Giza",
+      "era": "Old Kingdom to Classical Antiquity",
+      "pages": [12, 13, 70, 73, 78, 79],
+      "description": "Three monumental gleaming white Tura-limestone-cased pyramids and the carved limestone Great Sphinx gazing eastward across the Giza desert plateau.",
+      "prompt_token": "Breathtaking panorama of the three Great Pyramids of Giza gleaming in smooth pale white limestone casing alongside the colossal carved limestone Great Sphinx under a clear azure Egyptian sky"
+    },
+    {
+      "id": "bg_inside_great_pyramid",
+      "name": "Inside the Great Pyramid (Grand Gallery & King's Chamber)",
+      "era": "Old Kingdom Egypt",
+      "pages": [76, 77, 78, 79],
+      "description": "Soaring corbeled limestone Grand Gallery passage leading into the austere red-granite King's Chamber housing a massive carved granite sarcophagus lit by warm oil lamps.",
+      "prompt_token": "Interior of the Great Pyramid of Giza showing the towering stepped corbeled limestone walls of the Grand Gallery leading into the red-granite King's Chamber with a monumental carved granite sarcophagus illuminated by warm flickering oil lamps"
+    },
+    {
+      "id": "bg_nile_stone_quarry",
+      "name": "Ancient Limestone Quarry & Nile Stone Barges",
+      "era": "Old Kingdom Egypt",
+      "pages": [72, 74, 75],
+      "description": "Sun-drenched stepped pale limestone quarry cliffs along the Nile with massive wooden barges loaded with squared stone blocks moored at the riverbank.",
+      "prompt_token": "Sun-drenched ancient Egyptian stepped pale limestone quarry cliffs beside the Nile River, with heavy flat-bottomed wooden cargo barges loaded with squared white limestone blocks moored at a stone quay"
+    },
+    {
+      "id": "bg_valley_of_the_kings",
+      "name": "Valley of the Kings Desert Canyon",
+      "era": "New Kingdom to 1922",
+      "pages": [86, 87, 92, 93, 94, 95],
+      "description": "Arid sun-scorched limestone canyon in Thebes beneath the natural pyramid-shaped peak of el-Qurn, concealing hidden rock-cut royal tomb entrances.",
+      "prompt_token": "Arid sun-scorched golden limestone canyon of the Valley of the Kings beneath the natural pyramid-shaped desert peak of el-Qurn, with recessed rock-cut royal tomb entrances carved into the cliff base"
+    },
+    {
+      "id": "bg_painted_burial_chamber",
+      "name": "Painted Royal Burial Chamber & Sarcophagus",
+      "era": "New Kingdom Egypt",
+      "pages": [80, 81, 82, 83, 84, 98, 99],
+      "description": "Underground rock-cut tomb chamber with vibrant ochre, lapis-blue, and gold mural paintings of Egyptian gods, gilded wooden shrines, alabaster vessels, and carved stone sarcophagus.",
+      "prompt_token": "Underground New Kingdom royal burial chamber with vividly painted ochre-and-lapis plaster wall murals of Egyptian deities, a gleaming gilded wooden shrine, alabaster jars, and a carved stone sarcophagus in warm torchlight"
+    },
+    {
+      "id": "bg_tomb_robbers_tunnel",
+      "name": "Torchlit Tomb Robbers' Tunnel",
+      "era": "Late New Kingdom Egypt",
+      "pages": [85, 86, 87, 88, 89],
+      "description": "Narrow rough-hewn subterranean limestone tunnel broken through a sealed plastered tomb wall, shadowed in dramatic flickering oil-lamp light.",
+      "prompt_token": "Dramatic narrow subterranean limestone tunnel dug through a sealed ancient Egyptian tomb wall, scattered plaster rubble, shadows dancing in the warm glow of a clay oil lamp"
+    },
+    {
+      "id": "bg_carter_excavation_1922",
+      "name": "1922 Howard Carter's Excavation Camp",
+      "era": "November 1922 (Valley of the Kings)",
+      "pages": [94, 95, 96, 97],
+      "description": "Historic 1922 desert archaeological dig with canvas shade tents, wooden sand-sifting trays, hand-dug stone staircase descending into the desert floor, and wooden packing crates.",
+      "prompt_token": "Authentic November 1922 archaeological excavation site in the Valley of the Kings with weathered canvas shade tents, sixteen newly uncovered ancient stone steps descending into the desert floor, wooden crates, and woven sand baskets"
+    },
+    {
+      "id": "bg_tut_sealed_antechamber_1922",
+      "name": "Opening of King Tut's Antechamber (1922)",
+      "era": "November 26, 1922",
+      "pages": [96, 97, 98, 99, 100, 101],
+      "description": "Dramatic candlelit breach in an ancient plastered doorway revealing a breathtaking room crammed with gilded animal-headed couches, disassembled golden chariots, statues, and chests untouched for 3,000 years.",
+      "prompt_token": "Historic 1922 candlelit view peering through a small breach in a sealed ancient Egyptian doorway into King Tutankhamun's untouched antechamber packed with gleaming golden animal-headed couches, gilded chariots, alabaster vases, and dark wood guardian statues"
+    },
+    {
+      "id": "bg_tut_treasures_gallery",
+      "name": "King Tut's Golden Treasures & Mask",
+      "era": "New Kingdom / Modern Museum",
+      "pages": [100, 101, 102, 103, 104],
+      "description": "Intimate museum-grade display of Tutankhamun's solid gold funerary mask inlaid with lapis lazuli, golden throne, jeweled pectorals, and nested gilded coffins.",
+      "prompt_token": "Warm museum-lit exhibition hall displaying ancient Egyptian royal treasures: the iconic solid-gold funerary mask inlaid with deep blue lapis lazuli, gilded inlaid wooden throne, turquoise-and-carnelian pectorals, and carved alabaster vessels"
+    },
+    {
+      "id": "bg_rosetta_stone_hieroglyphs",
+      "name": "Rosetta Stone & Carved Hieroglyphic Wall",
+      "era": "196 B.C. / 1822 Discovery",
+      "pages": [22, 23, 24, 25],
+      "description": "Close study of the dark granodiorite Rosetta Stone stele inscribed with three ancient scripts alongside deeply incised sandstone temple hieroglyphs.",
+      "prompt_token": "Close museum-lit study of the dark charcoal granodiorite Rosetta Stone stele carved with three distinct bands of ancient inscriptions, set beside sunlit golden sandstone temple reliefs covered in crisp carved hieroglyphs"
+    },
+    {
+      "id": "bg_modern_giza_cairo",
+      "name": "Modern Giza Pyramids & Cairo Museum",
+      "era": "Present Day Egypt",
+      "pages": [14, 105, 106, 108, 110, 112],
+      "description": "Iconic weathered golden limestone Pyramids of Giza glowing at sunset with modern visitors in the distance, paired with a bright modern Egyptology museum gallery.",
+      "prompt_token": "Iconic weathered golden limestone Pyramids of Giza glowing warmly under a golden-hour Egyptian sky with distant desert horizon and a modern sunlit Egyptian museum gallery displaying ancient artifacts"
+    }
+  ]
+}
